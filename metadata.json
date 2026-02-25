@@ -1,0 +1,7 @@
+{
+  "name": "Green Pot",
+  "description": "AI-driven community delivery optimization and carbon reduction platform for apartment complexes.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
